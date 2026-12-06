@@ -113,3 +113,4 @@ venv/
 # If you use Git LFS, keep this commented out
 # *.psd
 # *.zip
+.DS_Store
